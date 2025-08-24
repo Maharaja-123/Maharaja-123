@@ -4,7 +4,7 @@
 
 - 🌱 I’m currently learning **Fullstack Web Development**
 - 💬 Ask me about **Frontend Development, Java, DSA**
-- 📫 Reach me at: **cse123raja@gmail.com**
+- 📫 Reach me at: **mmaharajasivam@gmail.com**
 
 ---
 
